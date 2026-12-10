@@ -1,0 +1,82 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Databases & Backups
+*.sqlite
+*.sqlite3
+*.db
+data/
+backups/
+
+# OCR Model Caches (>100MB GitHub limit)
+app/.models/
+.models/
+
+# Application storage & generated artifacts
+app/storage/originals/*
+!app/storage/originals/.gitkeep
+storage/originals/*
+!storage/originals/.gitkeep
+storage/translated_pdfs/
+storage/extracted_assets/
+storage/tmp_isolated/
+storage/chroma_legal_kb/
+storage/legal_kb/
+storage/validation/
+
+# Private property documents & ad-hoc root test outputs
+Vinod Sarala documents/
+test_*.png
+test_*.pdf
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
